@@ -1,0 +1,9 @@
+package.json
+{
+"name": "calcul-moyenne",
+"version": "1.0.0",
+"scripts": {
+"test": "node --test",
+"build": "node scripts/build.js"
+}
+}
